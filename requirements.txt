@@ -1,0 +1,7 @@
+hidapi>=0.14
+numpy>=2.0
+dxcam>=0.3
+soundcard>=0.4.5
+mss>=10.0
+pystray>=0.19.5
+Pillow>=11
